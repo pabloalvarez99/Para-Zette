@@ -1,0 +1,13 @@
+# Obsidian workspace (changes every session, not worth tracking)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files
+*.tmp
+*~
